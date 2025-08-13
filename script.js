@@ -22,29 +22,6 @@ function obtenerFechaHoy() {
     return hoy.toISOString().split('T')[0];
 }
 
-// Configurar video de fondo
-function configurarVideoFondo() {
-    const video = document.querySelector('.video-background');
-
-    // Lista de videos del espacio gratuitos (como estudiante, busqué opciones gratuitas)
-    const videosEspacio = [
-        'https://cdn.pixabay.com/video/2016/05/12/3611-165005717_large.mp4', // Estrellas
-        'https://cdn.pixabay.com/video/2019/07/31/25745-352567745_large.mp4', // Galaxia
-        'https://cdn.pixabay.com/video/2020/04/21/38643-413490302_large.mp4'  // Nebulosa
-    ];
-
-    // Seleccionar video aleatorio
-    const videoAleatorio = videosEspacio[Math.floor(Math.random() * videosEspacio.length)];
-    video.src = videoAleatorio;
-
-    // Manejar errores de carga del video
-    video.addEventListener('error', function () {
-        console.log('⚠️ Error cargando video, usando gradiente de respaldo');
-        video.style.display = 'none';
-    });
-
-    console.log('🎬 Video de fondo configurado:', videoAleatorio);
-}
 
 // Configurar selector de fecha
 function configurarSelectorFecha() {
@@ -199,7 +176,6 @@ function cargarFavorito(fecha) {
 
 // Inicializar
 function inicializarApp() {
-    configurarVideoFondo();
     configurarSelectorFecha();
     mostrarFavoritos();
     cargarImagenHoy();
