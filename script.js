@@ -3,7 +3,7 @@ let imagenActual = null;
 const apiKey = 'XIlbkVxunizeduAsDMXRetcJyYiad9pvvcqeFthJ';
 const baseUrl = 'https://api.nasa.gov/planetary/apod';
 
-// Elementos del DOM en español
+// Elementos del DOM 
 const selectorFecha = document.getElementById('selectorFecha');
 const mensajeCargando = document.getElementById('mensajeCargando');
 const mensajeError = document.getElementById('mensajeError');
@@ -15,7 +15,7 @@ const videoApod = document.getElementById('videoApod');
 const explicacionApod = document.getElementById('explicacionApod');
 const listaFavoritos = document.getElementById('listaFavoritos');
 
-// Fecha de hoy en formato local
+// Fecha de hoy
 function obtenerFechaHoy() {
     const hoy = new Date();
     hoy.setMinutes(hoy.getMinutes() - hoy.getTimezoneOffset());
